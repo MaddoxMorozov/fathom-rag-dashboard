@@ -59,7 +59,7 @@ def main():
         import uvicorn
         
         port = int(os.environ.get("PORT", 8000))
-        logger.info(f"Starting web dashboard on http://localhost:{port}")
+        logger.info(f"Starting web dashboard on http://0.0.0.0:{port}")
         
         uvicorn.run(
             "src.web:app",
