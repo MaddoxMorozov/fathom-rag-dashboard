@@ -24,6 +24,20 @@ EMBEDDING_DIMS = {
 
 class RagEngine:
     def __init__(self):
+        self.initialized = False
+        self.client = None
+        self.embeddings = None
+        self.llm = None
+        self.collection_name = None
+        self.embedding_dim = 384
+
+    def _lazy_init(self):
+        """Initialize components if not already initialized."""
+        if self.initialized:
+            return
+
+        logger.info("Initializing RagEngine components lazily...")
+        
         # Initialize Qdrant
         self.client = QdrantClient(path=settings.QDRANT_PATH)
         self.collection_name = settings.COLLECTION_NAME
@@ -35,6 +49,8 @@ class RagEngine:
         self._init_llm()
         
         self._ensure_collection()
+        self.initialized = True
+        logger.info("RagEngine initialization complete.")
     
     def _init_embeddings(self):
         """Initialize embeddings based on EMBEDDING_PROVIDER setting."""
@@ -92,7 +108,7 @@ class RagEngine:
             self.client.create_collection(
                 collection_name=self.collection_name,
                 vectors_config=models.VectorParams(
-                    size=384, # all-MiniLM-L6-v2 embedding size
+                    size=self.embedding_dim,
                     distance=models.Distance.COSINE
                 )
             )
@@ -101,6 +117,7 @@ class RagEngine:
         """
         Splits transcript into chunks and indexes them.
         """
+        self._lazy_init()
         logger.info(f"Ingesting transcript {recording_id} into RAG")
         
         text_splitter = RecursiveCharacterTextSplitter(
@@ -166,6 +183,7 @@ class RagEngine:
         """
         Retrieves context and generates an answer.
         """
+        self._lazy_init()
         logger.info(f"Querying RAG: {question}")
         
         try:
@@ -210,6 +228,7 @@ Question: {question}
             recording_ids: List of recording IDs to search within
             k: Number of chunks to retrieve
         """
+        self._lazy_init()
         logger.info(f"Querying RAG (filtered by {len(recording_ids)} meetings): {question}")
         
         try:
@@ -260,7 +279,7 @@ Question: {question}
                 "meetings": ", ".join(meeting_titles)
             })
             return response
-
+            
         except Exception as e:
             logger.error(f"Error querying RAG (filtered): {e}")
             return f"Error processing your question: {e}"
