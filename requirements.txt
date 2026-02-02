@@ -1,0 +1,17 @@
+langchain
+langchain-community
+langchain-core
+langchain-google-genai
+pydantic
+requests
+python-dotenv
+qdrant-client
+tenacity
+apscheduler
+colorlog
+langchain-openai
+langchain-huggingface
+sentence-transformers
+fastapi
+uvicorn
+pydantic-settings

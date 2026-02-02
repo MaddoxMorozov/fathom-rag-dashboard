@@ -1,0 +1,18 @@
+2026-02-02 14:44:15 - fathom_rag - INFO - Using Google Gemini for Embeddings and LLM
+Traceback (most recent call last):
+  File "D:\AAAA_imp_chatt\Fathom_project\main.py", line 1, in <module>
+    from src.scheduler import start_scheduler
+  File "D:\AAAA_imp_chatt\Fathom_project\src\scheduler.py", line 6, in <module>
+    from .rag_engine import rag_engine
+  File "D:\AAAA_imp_chatt\Fathom_project\src\rag_engine.py", line 138, in <module>
+    rag_engine = RagEngine()
+                 ^^^^^^^^^^^
+  File "D:\AAAA_imp_chatt\Fathom_project\src\rag_engine.py", line 23, in __init__
+    self.embeddings = GoogleGenerativeAIEmbeddings(model=settings.EMBEDDING_MODEL)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\anaconda\envs\fathom_env\Lib\site-packages\pydantic\main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for GoogleGenerativeAIEmbeddings
+  Value error, API key required for Gemini Developer API. Provide api_key parameter or set GOOGLE_API_KEY/GEMINI_API_KEY environment variable. [type=value_error, input_value={'model': 'models/embedding-001'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error

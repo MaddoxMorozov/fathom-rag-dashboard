@@ -1,0 +1,34 @@
+Testing API Key: SyLxf...yVrQE
+
+--- Testing https://api.fathom.video/v1/recordings ---
+Headers keys: ['Authorization']
+Error: HTTPSConnectionPool(host='api.fathom.video', port=443): Max retries exceeded with url: /v1/recordings (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001951728AF30>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+
+--- Testing https://api.fathom.video/v1/recordings ---
+Headers keys: ['X-Api-Key']
+Error: HTTPSConnectionPool(host='api.fathom.video', port=443): Max retries exceeded with url: /v1/recordings (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001951728AEA0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+
+--- Testing https://api.fathom.ai/v1/recordings ---
+Headers keys: ['Authorization']
+Status: 404
+Response: default backend - 404...
+
+--- Testing https://api.fathom.ai/v1/recordings ---
+Headers keys: ['X-Api-Key']
+Status: 404
+Response: default backend - 404...
+
+--- Testing https://api.fathom.ai/external/v1/meetings ---
+Headers keys: ['Authorization']
+Status: 401
+Response: ...
+
+--- Testing https://api.fathom.ai/external/v1/meetings ---
+Headers keys: ['X-Api-Key']
+Status: 503
+Response: ...
+
+--- Testing https://api.fathom.ai/v1/meetings ---
+Headers keys: ['Authorization']
+Status: 404
+Response: default backend - 404...

@@ -1,0 +1,534 @@
+2026-02-02 11:38:35,903 - fathom_rag - INFO - Attempting to connect to Fathom API...
+2026-02-02 11:38:35,904 - fathom_rag - INFO - Fetching recordings from https://api.fathom.video/v1/recordings
+2026-02-02 11:38:35,933 - fathom_rag - ERROR - Error fetching recordings: HTTPSConnectionPool(host='api.fathom.video', port=443): Max retries exceeded with url: /v1/recordings (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000178E34F0170>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-02-02 11:38:37,937 - fathom_rag - INFO - Fetching recordings from https://api.fathom.video/v1/recordings
+2026-02-02 11:38:37,947 - fathom_rag - ERROR - Error fetching recordings: HTTPSConnectionPool(host='api.fathom.video', port=443): Max retries exceeded with url: /v1/recordings (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000178E3536780>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-02-02 11:38:39,952 - fathom_rag - INFO - Fetching recordings from https://api.fathom.video/v1/recordings
+2026-02-02 11:38:39,960 - fathom_rag - ERROR - Error fetching recordings: HTTPSConnectionPool(host='api.fathom.video', port=443): Max retries exceeded with url: /v1/recordings (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000178E3536870>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-02-02 11:38:39,964 - fathom_rag - ERROR - Verification Failed: RetryError[<Future at 0x178e349f8c0 state=finished raised ConnectionError>]
+2026-02-02 11:39:03,535 - fathom_rag - INFO - Attempting to connect to Fathom API...
+2026-02-02 11:39:03,549 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/v1/recordings
+2026-02-02 11:39:06,382 - fathom_rag - ERROR - Error fetching recordings: 404 Client Error: Not Found for url: https://api.fathom.ai/v1/recordings
+2026-02-02 11:39:08,391 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/v1/recordings
+2026-02-02 11:39:11,547 - fathom_rag - ERROR - Error fetching recordings: 404 Client Error: Not Found for url: https://api.fathom.ai/v1/recordings
+2026-02-02 11:39:13,557 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/v1/recordings
+2026-02-02 11:39:16,177 - fathom_rag - ERROR - Error fetching recordings: 404 Client Error: Not Found for url: https://api.fathom.ai/v1/recordings
+2026-02-02 11:39:16,179 - fathom_rag - ERROR - Verification Failed: RetryError[<Future at 0x26530572e40 state=finished raised HTTPError>]
+2026-02-02 11:39:27,768 - fathom_rag - INFO - Attempting to connect to Fathom API...
+2026-02-02 11:39:27,771 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:39:30,199 - fathom_rag - ERROR - Error fetching recordings: 401 Client Error: Unauthorized for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:39:32,206 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:39:34,544 - fathom_rag - ERROR - Error fetching recordings: 401 Client Error: Unauthorized for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:39:36,550 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:39:38,662 - fathom_rag - ERROR - Error fetching recordings: 401 Client Error: Unauthorized for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:39:38,664 - fathom_rag - ERROR - Verification Failed: RetryError[<Future at 0x17a8afd45c0 state=finished raised HTTPError>]
+2026-02-02 11:40:47,933 - fathom_rag - INFO - Attempting to connect to Fathom API...
+2026-02-02 11:40:47,962 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:40:51,286 - fathom_rag - ERROR - Error fetching recordings: 401 Client Error: Unauthorized for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:40:53,295 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:40:56,872 - fathom_rag - ERROR - Error fetching recordings: 401 Client Error: Unauthorized for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:40:58,877 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:41:02,149 - fathom_rag - ERROR - Error fetching recordings: 401 Client Error: Unauthorized for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:41:02,152 - fathom_rag - ERROR - Verification Failed: RetryError[<Future at 0x1f8329de5d0 state=finished raised HTTPError>]
+2026-02-02 11:41:18,424 - fathom_rag - INFO - Attempting to connect to Fathom API...
+2026-02-02 11:41:18,424 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:41:19,774 - fathom_rag - ERROR - Error fetching recordings: 401 Client Error: Unauthorized for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:41:21,777 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:41:25,169 - fathom_rag - ERROR - Error fetching recordings: 401 Client Error: Unauthorized for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:41:27,186 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:41:29,503 - fathom_rag - ERROR - Error fetching recordings: 401 Client Error: Unauthorized for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:41:29,519 - fathom_rag - ERROR - Verification Failed: RetryError[<Future at 0x1d5dd233260 state=finished raised HTTPError>]
+2026-02-02 11:42:21,542 - fathom_rag - INFO - Attempting to connect to Fathom API...
+2026-02-02 11:42:21,543 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:42:23,964 - fathom_rag - ERROR - Error fetching recordings: 503 Server Error: Service Unavailable for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:42:25,969 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:42:28,656 - fathom_rag - ERROR - Error fetching recordings: 503 Server Error: Service Unavailable for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:42:30,662 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:42:33,320 - fathom_rag - ERROR - Error fetching recordings: 503 Server Error: Service Unavailable for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:42:33,322 - fathom_rag - ERROR - Verification Failed: RetryError[<Future at 0x25b2dac3020 state=finished raised HTTPError>]
+2026-02-02 11:46:42,001 - fathom_rag - INFO - Attempting to connect to Fathom API...
+2026-02-02 11:46:42,001 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:46:45,151 - fathom_rag - ERROR - Error fetching recordings: 503 Server Error: Service Unavailable for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:46:47,157 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:46:49,798 - fathom_rag - ERROR - Error fetching recordings: 503 Server Error: Service Unavailable for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:46:51,804 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:46:54,150 - fathom_rag - ERROR - Error fetching recordings: 503 Server Error: Service Unavailable for url: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:46:54,151 - fathom_rag - ERROR - Verification Failed: RetryError[<Future at 0x1cc3fc935f0 state=finished raised HTTPError>]
+2026-02-02 11:50:11,610 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/recordings
+2026-02-02 11:50:15,371 - fathom_rag - INFO - Status: 404
+2026-02-02 11:51:35,051 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/recordings
+2026-02-02 11:51:39,387 - fathom_rag - INFO - Status: 404
+2026-02-02 11:52:27,777 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/recordings
+2026-02-02 11:52:30,957 - fathom_rag - INFO - Status: 404
+2026-02-02 11:53:50,904 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 11:53:52,472 - fathom_rag - INFO - Status: 200
+2026-02-02 11:53:52,474 - fathom_rag - INFO - Success! Found 0 recordings.
+2026-02-02 12:00:27,087 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:00:30,757 - fathom_rag - INFO - Status: 200
+2026-02-02 12:00:30,757 - fathom_rag - INFO - Success! Found 0 recordings.
+2026-02-02 12:01:06,506 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:01:10,377 - fathom_rag - INFO - Status: 200
+2026-02-02 12:01:10,377 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 12:01:10,378 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/recordings
+2026-02-02 12:01:11,622 - fathom_rag - INFO - Status: 404
+2026-02-02 12:01:11,634 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/v1/recordings
+2026-02-02 12:01:13,139 - fathom_rag - INFO - Status: 404
+2026-02-02 12:01:13,139 - fathom_rag - ERROR - Failed. Response: default backend - 404
+2026-02-02 12:27:49,576 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:27:53,025 - fathom_rag - INFO - Status: 200
+2026-02-02 12:27:53,027 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 12:27:53,027 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/recordings
+2026-02-02 12:27:55,385 - fathom_rag - INFO - Status: 404
+2026-02-02 12:27:55,498 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/v1/recordings
+2026-02-02 12:27:57,366 - fathom_rag - INFO - Status: 404
+2026-02-02 12:27:57,369 - fathom_rag - ERROR - Failed. Response: default backend - 404
+2026-02-02 12:29:00,305 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:29:03,390 - fathom_rag - INFO - Status: 200
+2026-02-02 12:29:03,391 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 12:29:03,395 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/recordings
+2026-02-02 12:29:05,445 - fathom_rag - INFO - Status: 404
+2026-02-02 12:29:05,542 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/v1/recordings
+2026-02-02 12:29:07,808 - fathom_rag - INFO - Status: 404
+2026-02-02 12:29:07,810 - fathom_rag - ERROR - Failed. Response: default backend - 404
+2026-02-02 12:30:15,968 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:30:18,243 - fathom_rag - INFO - Status: 200
+2026-02-02 12:30:18,245 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 12:30:55,006 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:30:58,177 - fathom_rag - INFO - Status: 200
+2026-02-02 12:30:58,181 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 12:34:53,578 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:34:56,127 - fathom_rag - INFO - Status: 200
+2026-02-02 12:34:56,139 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 12:35:19,999 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:35:20,002 - fathom_rag - INFO - Querying with params: {'limit': 100, 'created_after': '2020-01-01T00:00:00Z'}
+2026-02-02 12:35:23,016 - fathom_rag - INFO - Status: 200
+2026-02-02 12:35:23,024 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 12:35:46,811 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:35:46,817 - fathom_rag - INFO - Querying with params: {'limit': 100, 'created_after': '2020-01-01T00:00:00Z'}
+2026-02-02 12:35:49,820 - fathom_rag - INFO - Status: 200
+2026-02-02 12:35:49,822 - fathom_rag - INFO - Empty results. Available keys in response: ['items', 'next_cursor', 'limit']
+2026-02-02 12:35:49,823 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 12:38:44,426 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:38:44,429 - fathom_rag - INFO - Querying with params: {'limit': 100, 'created_after': '2020-01-01T00:00:00Z'}
+2026-02-02 12:38:47,258 - fathom_rag - INFO - Status: 200
+2026-02-02 12:38:47,261 - fathom_rag - INFO - Empty results. Available keys in response: ['items', 'next_cursor', 'limit']
+2026-02-02 12:38:47,263 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 12:54:55,750 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:54:55,751 - fathom_rag - INFO - Querying with params: {'limit': 100, 'created_after': '2020-01-01T00:00:00Z'}
+2026-02-02 12:54:57,817 - fathom_rag - INFO - Status: 200
+2026-02-02 12:54:57,818 - fathom_rag - INFO - Empty results. Available keys in response: ['items', 'next_cursor', 'limit']
+2026-02-02 12:54:57,821 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 12:56:41,204 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 12:56:41,206 - fathom_rag - INFO - Querying with params: {'limit': 100}
+2026-02-02 12:56:43,744 - fathom_rag - INFO - Status: 200
+2026-02-02 12:56:43,746 - fathom_rag - INFO - Empty results. Available keys in response: ['items', 'next_cursor', 'limit']
+2026-02-02 12:56:43,747 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 12:59:34,744 - fathom_rag - INFO - Checking access for ID: 552897393
+2026-02-02 12:59:34,746 - fathom_rag - INFO - Probing: https://api.fathom.ai/external/v1/meetings/552897393
+2026-02-02 12:59:37,185 - fathom_rag - INFO - [X-Api-Key] Status: 404
+2026-02-02 12:59:39,013 - fathom_rag - INFO - [Bearer] Status: 404
+2026-02-02 12:59:39,015 - fathom_rag - INFO - Probing: https://api.fathom.ai/v1/recordings/552897393
+2026-02-02 12:59:41,820 - fathom_rag - INFO - [X-Api-Key] Status: 404
+2026-02-02 12:59:44,546 - fathom_rag - INFO - [Bearer] Status: 404
+2026-02-02 12:59:44,549 - fathom_rag - INFO - Probing: https://api.fathom.video/v1/recordings/552897393
+2026-02-02 12:59:44,585 - fathom_rag - ERROR - Error probing https://api.fathom.video/v1/recordings/552897393: HTTPSConnectionPool(host='api.fathom.video', port=443): Max retries exceeded with url: /v1/recordings/552897393 (Caused by NameResolutionError("HTTPSConnection(host='api.fathom.video', port=443): Failed to resolve 'api.fathom.video' ([Errno 11001] getaddrinfo failed)"))
+2026-02-02 12:59:44,588 - fathom_rag - INFO - Probing: https://api.fathom.ai/v1/meetings/552897393
+2026-02-02 12:59:47,341 - fathom_rag - INFO - [X-Api-Key] Status: 404
+2026-02-02 12:59:49,574 - fathom_rag - INFO - [Bearer] Status: 404
+2026-02-02 13:02:27,284 - fathom_rag - INFO - Checking identity for key: -SyLx...
+2026-02-02 13:02:27,286 - fathom_rag - INFO - Probing https://api.fathom.ai/external/v1/users/me
+2026-02-02 13:02:30,439 - fathom_rag - INFO - Status: 404
+2026-02-02 13:02:30,443 - fathom_rag - INFO - Probing https://api.fathom.ai/v1/users/me
+2026-02-02 13:02:33,212 - fathom_rag - INFO - Status: 404
+2026-02-02 13:02:33,215 - fathom_rag - INFO - Probing https://api.fathom.ai/external/v1/connected_user
+2026-02-02 13:02:35,624 - fathom_rag - INFO - Status: 404
+2026-02-02 13:05:41,931 - fathom_rag - INFO - Checking identity for key: -SyLx...
+2026-02-02 13:05:41,933 - fathom_rag - INFO - Probing https://api.fathom.ai/external/v1/users/me
+2026-02-02 13:05:45,159 - fathom_rag - INFO - Status: 404
+2026-02-02 13:05:45,159 - fathom_rag - INFO - Probing https://api.fathom.ai/v1/users/me
+2026-02-02 13:05:47,996 - fathom_rag - INFO - Status: 404
+2026-02-02 13:05:48,003 - fathom_rag - INFO - Probing https://api.fathom.ai/v1/account
+2026-02-02 13:05:51,254 - fathom_rag - INFO - Status: 404
+2026-02-02 13:05:51,254 - fathom_rag - INFO - Probing https://api.fathom.ai/external/v1/account
+2026-02-02 13:05:54,045 - fathom_rag - INFO - Status: 404
+2026-02-02 13:05:54,051 - fathom_rag - INFO - Probing https://api.usefathom.com/v1/account
+2026-02-02 13:05:59,530 - fathom_rag - INFO - Status: 200
+2026-02-02 13:05:59,548 - fathom_rag - ERROR - Error: Expecting value: line 1 column 1 (char 0)
+2026-02-02 14:31:16,439 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 14:31:16,442 - fathom_rag - INFO - Querying with params: {'limit': 100, 'calendar_invitees_domains_type': 'all'}
+2026-02-02 14:31:17,543 - fathom_rag - INFO - Status: 200
+2026-02-02 14:31:17,543 - fathom_rag - INFO - Empty results. Available keys in response: ['items', 'next_cursor', 'limit']
+2026-02-02 14:31:17,544 - fathom_rag - INFO - Success! Found 0 items.
+2026-02-02 14:31:52,770 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 14:31:52,772 - fathom_rag - INFO - Querying with params: {'limit': 100, 'calendar_invitees_domains_type': 'all'}
+2026-02-02 14:31:53,810 - fathom_rag - INFO - Status: 200
+2026-02-02 14:31:53,812 - fathom_rag - INFO - Success! Found 2 items.
+2026-02-02 14:31:53,812 - fathom_rag - INFO - Sample: {'title': 'unga bunga', 'meeting_title': 'unga bunga', 'url': 'https://fathom.video/calls/552897393', 'created_at': '2026-02-02T07:24:01Z', 'scheduled_start_time': '2026-02-02T07:22:00Z', 'scheduled_end_time': '2026-02-02T08:22:00Z', 'recording_id': 118794290, 'recording_start_time': '2026-02-02T07:22:35Z', 'recording_end_time': '2026-02-02T07:23:55Z', 'calendar_invitees_domains_type': 'one_or_more_external', 'transcript': None, 'transcript_language': 'unknown', 'default_summary': None, 'action_items': None, 'calendar_invitees': [{'name': 'amit.roychowdhury@innofied.com', 'email': 'amit.roychowdhury@innofied.com', 'email_domain': 'innofied.com', 'is_external': True, 'matched_speaker_display_name': None}, {'name': 'Sohom Kar', 'email': 'sohom@insightstap.com', 'email_domain': 'insightstap.com', 'is_external': False, 'matched_speaker_display_name': None}], 'recorded_by': {'name': 'Sohom Kar', 'email': 'sohom@insightstap.com', 'email_domain': 'insightstap.com', 'team': None}, 'share_url': 'https://fathom.video/share/EK7XQ1PU2KRmsDEhuoexdUAgrV9zFGtF', 'crm_matches': None}
+2026-02-02 14:33:43,223 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 14:33:43,224 - fathom_rag - INFO - Querying with params: {'limit': 100, 'calendar_invitees_domains_type': 'all'}
+2026-02-02 14:33:44,232 - fathom_rag - INFO - Status: 200
+2026-02-02 14:33:44,232 - fathom_rag - INFO - Success! Found 2 items.
+2026-02-02 14:33:44,232 - fathom_rag - INFO - Sample: {'title': 'unga bunga', 'meeting_title': 'unga bunga', 'url': 'https://fathom.video/calls/552897393', 'created_at': '2026-02-02T07:24:01Z', 'scheduled_start_time': '2026-02-02T07:22:00Z', 'scheduled_end_time': '2026-02-02T08:22:00Z', 'recording_id': 118794290, 'recording_start_time': '2026-02-02T07:22:35Z', 'recording_end_time': '2026-02-02T07:23:55Z', 'calendar_invitees_domains_type': 'one_or_more_external', 'transcript': None, 'transcript_language': 'unknown', 'default_summary': None, 'action_items': None, 'calendar_invitees': [{'name': 'amit.roychowdhury@innofied.com', 'email': 'amit.roychowdhury@innofied.com', 'email_domain': 'innofied.com', 'is_external': True, 'matched_speaker_display_name': None}, {'name': 'Sohom Kar', 'email': 'sohom@insightstap.com', 'email_domain': 'insightstap.com', 'is_external': False, 'matched_speaker_display_name': None}], 'recorded_by': {'name': 'Sohom Kar', 'email': 'sohom@insightstap.com', 'email_domain': 'insightstap.com', 'team': None}, 'share_url': 'https://fathom.video/share/EK7XQ1PU2KRmsDEhuoexdUAgrV9zFGtF', 'crm_matches': None}
+2026-02-02 14:34:43,689 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 14:34:43,691 - fathom_rag - INFO - Querying with params: {'limit': 100, 'calendar_invitees_domains_type': 'all'}
+2026-02-02 14:34:44,735 - fathom_rag - INFO - Status: 200
+2026-02-02 14:34:44,738 - fathom_rag - INFO - Success! Found 2 items.
+2026-02-02 14:34:44,739 - fathom_rag - INFO - Sample: {'title': 'unga bunga', 'meeting_title': 'unga bunga', 'url': 'https://fathom.video/calls/552897393', 'created_at': '2026-02-02T07:24:01Z', 'scheduled_start_time': '2026-02-02T07:22:00Z', 'scheduled_end_time': '2026-02-02T08:22:00Z', 'recording_id': 118794290, 'recording_start_time': '2026-02-02T07:22:35Z', 'recording_end_time': '2026-02-02T07:23:55Z', 'calendar_invitees_domains_type': 'one_or_more_external', 'transcript': None, 'transcript_language': 'unknown', 'default_summary': None, 'action_items': None, 'calendar_invitees': [{'name': 'amit.roychowdhury@innofied.com', 'email': 'amit.roychowdhury@innofied.com', 'email_domain': 'innofied.com', 'is_external': True, 'matched_speaker_display_name': None}, {'name': 'Sohom Kar', 'email': 'sohom@insightstap.com', 'email_domain': 'insightstap.com', 'is_external': False, 'matched_speaker_display_name': None}], 'recorded_by': {'name': 'Sohom Kar', 'email': 'sohom@insightstap.com', 'email_domain': 'insightstap.com', 'team': None}, 'share_url': 'https://fathom.video/share/EK7XQ1PU2KRmsDEhuoexdUAgrV9zFGtF', 'crm_matches': None}
+2026-02-02 14:34:44,739 - fathom_rag - INFO - Attempting to fetch transcript for Recording ID: 118794290
+2026-02-02 14:34:45,637 - fathom_rag - INFO - Transcript Status: 404
+2026-02-02 14:34:45,638 - fathom_rag - ERROR - Transcript fetch failed: default backend - 404
+2026-02-02 14:34:57,249 - fathom_rag - INFO - Verifying against: https://api.fathom.ai/external/v1/meetings
+2026-02-02 14:34:57,249 - fathom_rag - INFO - Querying with params: {'limit': 100, 'calendar_invitees_domains_type': 'all'}
+2026-02-02 14:34:58,232 - fathom_rag - INFO - Status: 200
+2026-02-02 14:34:58,232 - fathom_rag - INFO - Success! Found 2 items.
+2026-02-02 14:34:58,232 - fathom_rag - INFO - Sample: {'title': 'unga bunga', 'meeting_title': 'unga bunga', 'url': 'https://fathom.video/calls/552897393', 'created_at': '2026-02-02T07:24:01Z', 'scheduled_start_time': '2026-02-02T07:22:00Z', 'scheduled_end_time': '2026-02-02T08:22:00Z', 'recording_id': 118794290, 'recording_start_time': '2026-02-02T07:22:35Z', 'recording_end_time': '2026-02-02T07:23:55Z', 'calendar_invitees_domains_type': 'one_or_more_external', 'transcript': None, 'transcript_language': 'unknown', 'default_summary': None, 'action_items': None, 'calendar_invitees': [{'name': 'amit.roychowdhury@innofied.com', 'email': 'amit.roychowdhury@innofied.com', 'email_domain': 'innofied.com', 'is_external': True, 'matched_speaker_display_name': None}, {'name': 'Sohom Kar', 'email': 'sohom@insightstap.com', 'email_domain': 'insightstap.com', 'is_external': False, 'matched_speaker_display_name': None}], 'recorded_by': {'name': 'Sohom Kar', 'email': 'sohom@insightstap.com', 'email_domain': 'insightstap.com', 'team': None}, 'share_url': 'https://fathom.video/share/EK7XQ1PU2KRmsDEhuoexdUAgrV9zFGtF', 'crm_matches': None}
+2026-02-02 14:34:58,232 - fathom_rag - INFO - Attempting to fetch transcript for Recording ID: 118794290
+2026-02-02 14:34:59,272 - fathom_rag - INFO - Transcript Status: 200
+2026-02-02 14:34:59,273 - fathom_rag - INFO - Transcript fetch successful!
+2026-02-02 14:34:59,274 - fathom_rag - INFO - Transcript Snippet: {'transcript': [{'speaker': {'display_name': 'Sohom Kar', 'matched_calendar_invitee_email': 'sohom@insightstap.com'}, 'text': 'Hello?', 'timestamp': '00:00:02'}, {'speaker': {'display_name': 'Sohom Ka
+2026-02-02 14:43:44,969 - fathom_rag - INFO - Using Google Gemini for Embeddings and LLM
+2026-02-02 14:44:15,887 - fathom_rag - INFO - Using Google Gemini for Embeddings and LLM
+2026-02-02 14:44:52,503 - fathom_rag - INFO - Using Google Gemini for Embeddings and LLM
+2026-02-02 14:44:55,398 - fathom_rag - INFO - Creating Qdrant collection: fathom_transcripts
+2026-02-02 14:44:56,146 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 14:44:56,146 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 14:44:56,148 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 14:44:57,186 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 14:44:57,188 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 14:44:57,189 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 14:44:58,257 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 14:44:58,366 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 14:44:58,738 - fathom_rag - ERROR - Error ingesting transcript 118794290: Error embedding content (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\nPlease retry in 1.042819824s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '1s'}]}}
+2026-02-02 14:44:58,741 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 14:44:58,741 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 14:45:00,360 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 14:45:00,362 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 14:45:00,564 - fathom_rag - ERROR - Error ingesting transcript 118786365: Error embedding content (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\nPlease retry in 59.21976999s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'embedding-001', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '59s'}]}}
+2026-02-02 14:45:00,565 - fathom_rag - INFO - Sync complete. Stats: {'new': 0, 'skipped': 0, 'errors': 2}
+2026-02-02 14:48:20,698 - fathom_rag - INFO - Using Google Gemini for Embeddings and LLM
+2026-02-02 14:48:23,290 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 14:48:23,290 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 14:48:23,291 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 14:48:24,407 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 14:48:24,410 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 14:48:24,411 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 14:48:25,477 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 14:48:25,477 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 14:48:25,889 - fathom_rag - ERROR - Error ingesting transcript 118794290: Error embedding content (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\nPlease retry in 33.88888867s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33s'}]}}
+2026-02-02 14:48:25,890 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 14:48:25,891 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 14:48:26,933 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 14:48:26,934 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 14:48:27,059 - fathom_rag - ERROR - Error ingesting transcript 118786365: Error embedding content (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\n* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0, model: embedding-001\nPlease retry in 32.716675857s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'embedding-001', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'embedding-001', 'location': 'global'}}, {'quotaMetric': 'generativelanguage.googleapis.com/embed_content_free_tier_requests', 'quotaId': 'EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'embedding-001'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '32s'}]}}
+2026-02-02 14:48:27,059 - fathom_rag - INFO - Sync complete. Stats: {'new': 0, 'skipped': 0, 'errors': 2}
+2026-02-02 15:04:04,268 - fathom_rag - INFO - Using Local HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 15:06:49,612 - fathom_rag - INFO - Using Local HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 15:06:54,797 - fathom_rag - INFO - Using Google Gemini for LLM
+2026-02-02 15:06:55,982 - fathom_rag - INFO - Creating Qdrant collection: fathom_transcripts
+2026-02-02 15:06:56,538 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 15:06:56,538 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 15:06:56,538 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:06:57,543 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:06:57,544 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 15:06:57,544 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 15:06:58,474 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 15:06:58,474 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 15:06:59,147 - fathom_rag - ERROR - Error ingesting transcript 118794290: Point id 118794290_0 is not a valid UUID
+2026-02-02 15:06:59,148 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 15:06:59,149 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 15:07:00,464 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 15:07:00,464 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 15:07:01,052 - fathom_rag - ERROR - Error ingesting transcript 118786365: Point id 118786365_0 is not a valid UUID
+2026-02-02 15:07:01,054 - fathom_rag - INFO - Sync complete. Stats: {'new': 0, 'skipped': 0, 'errors': 2}
+2026-02-02 15:08:20,060 - fathom_rag - INFO - Using Local HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 15:08:24,607 - fathom_rag - INFO - Using Google Gemini for LLM
+2026-02-02 15:08:25,814 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 15:08:25,814 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 15:08:25,816 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:08:26,820 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:08:26,822 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 15:08:26,822 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 15:08:27,809 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 15:08:27,809 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 15:08:28,064 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 15:08:28,066 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 15:08:28,066 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 15:08:29,059 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 15:08:29,059 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 15:08:30,812 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 15:08:33,360 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 15:08:33,361 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 15:08:58,877 - fathom_rag - INFO - Querying RAG: What happened in the unga bunga meeting?
+2026-02-02 15:08:58,896 - fathom_rag - ERROR - Error querying RAG: 'QdrantClient' object has no attribute 'search'
+2026-02-02 15:10:08,264 - fathom_rag - INFO - Using Local HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 15:10:12,862 - fathom_rag - INFO - Using Google Gemini for LLM
+2026-02-02 15:10:14,127 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 15:10:14,127 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 15:10:14,127 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:10:15,082 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:10:15,084 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 15:10:15,084 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 15:10:16,004 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 15:10:16,007 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 15:10:16,131 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 15:10:16,132 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 15:10:16,133 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 15:10:17,261 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 15:10:17,262 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 15:10:19,256 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 15:10:21,881 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 15:10:21,881 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 15:10:47,113 - fathom_rag - INFO - Querying RAG: What happened in the unga bunga meeting?
+2026-02-02 15:10:47,571 - fathom_rag - ERROR - Error querying RAG: Error calling model 'gemini-pro' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-02-02 15:12:11,376 - fathom_rag - INFO - Using Local HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 15:12:15,866 - fathom_rag - INFO - Using Google Gemini for LLM
+2026-02-02 15:12:17,146 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 15:12:17,146 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 15:12:17,148 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:12:18,132 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:12:18,132 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 15:12:18,138 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 15:12:19,066 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 15:12:19,070 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 15:12:19,562 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 15:12:19,562 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 15:12:19,562 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 15:12:20,605 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 15:12:20,606 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 15:12:22,178 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 15:12:24,994 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 15:12:24,996 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 15:12:37,709 - fathom_rag - INFO - Querying RAG: What happened in the unga bunga meeting?
+2026-02-02 15:13:12,438 - fathom_rag - ERROR - Error querying RAG: Error calling model 'gemini-2.0-flash' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 47.344069712s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}, {'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.0-flash'}}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}
+2026-02-02 15:16:26,352 - fathom_rag - INFO - Using Local HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 15:16:30,874 - fathom_rag - INFO - Using Google Gemini for LLM
+2026-02-02 15:16:32,154 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 15:16:32,154 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 15:16:32,154 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:16:33,157 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:16:33,157 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 15:16:33,159 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 15:16:34,141 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 15:16:34,142 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 15:16:34,264 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 15:16:34,265 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 15:16:34,265 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 15:16:35,388 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 15:16:35,388 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 15:16:36,970 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 15:16:39,559 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 15:16:39,559 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 15:17:06,696 - fathom_rag - INFO - Querying RAG: What happened in the unga bunga meeting?
+2026-02-02 15:17:06,955 - fathom_rag - ERROR - Error querying RAG: Error calling model 'gemini-3.0-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3.0-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-02-02 15:19:16,896 - fathom_rag - INFO - Using Local HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 15:19:21,410 - fathom_rag - INFO - Using Google Gemini for LLM
+2026-02-02 15:19:23,120 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 15:19:23,120 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 15:19:23,121 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:19:24,082 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:19:24,085 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 15:19:24,085 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 15:19:25,070 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 15:19:25,070 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 15:19:25,597 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 15:19:25,597 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 15:19:25,598 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 15:19:26,657 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 15:19:26,657 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 15:19:28,200 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 15:19:30,846 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 15:19:30,846 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 15:19:51,249 - fathom_rag - INFO - Querying RAG: What happened in the unga bunga meeting?
+2026-02-02 15:19:51,515 - fathom_rag - ERROR - Error querying RAG: Error calling model 'models/gemini-3.0-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-3.0-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-02-02 15:21:09,836 - fathom_rag - INFO - Using Local HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 15:21:14,409 - fathom_rag - INFO - Using Google Gemini for LLM
+2026-02-02 15:21:15,676 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 15:21:15,676 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 15:21:15,677 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:21:16,717 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:21:16,720 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 15:21:16,722 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 15:21:17,825 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 15:21:17,826 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 15:21:18,036 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 15:21:18,038 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 15:21:18,039 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 15:21:19,198 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 15:21:19,198 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 15:21:21,062 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 15:21:23,666 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 15:21:23,666 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 15:21:32,302 - fathom_rag - INFO - Querying RAG: What happened in the unga bunga meeting?
+2026-02-02 15:45:35,048 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 15:45:35,357 - fathom_rag - INFO - Starting web dashboard on http://localhost:8000
+2026-02-02 15:46:36,060 - fathom_rag - INFO - Using HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 15:46:43,404 - fathom_rag - INFO - Using Google LLM (gemini-3-flash-preview)
+2026-02-02 15:46:47,490 - fathom_rag - INFO - Starting Fathom RAG Dashboard...
+2026-02-02 15:46:47,494 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 15:46:47,494 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:46:49,720 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:46:49,727 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 15:46:49,730 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 15:46:51,994 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 15:46:51,998 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 15:46:52,489 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 15:46:52,492 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 15:46:52,494 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 15:46:55,164 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 15:46:55,185 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 15:46:58,884 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 15:47:02,224 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 15:47:02,230 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 15:47:32,857 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 15:47:32,859 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:47:34,230 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:47:34,234 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 15:47:34,236 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 15:47:35,384 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 15:47:35,384 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 15:47:35,598 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 15:47:35,599 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 15:47:35,599 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 15:47:36,933 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 15:47:36,935 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 15:47:38,870 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 15:47:41,646 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 15:47:41,646 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 15:47:58,298 - fathom_rag - INFO - Querying RAG (filtered by 1 meetings): whats been discussed here
+2026-02-02 15:53:04,849 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:53:05,873 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:55:27,754 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:55:28,884 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:55:50,965 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:55:52,048 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:56:34,448 - fathom_rag - INFO - Shutting down Fathom RAG Dashboard...
+2026-02-02 15:56:38,280 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 15:56:38,371 - fathom_rag - INFO - Starting web dashboard on http://localhost:8000
+2026-02-02 15:56:58,909 - fathom_rag - INFO - Using HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 15:57:03,724 - fathom_rag - INFO - Using Google LLM (gemini-3-flash-preview)
+2026-02-02 15:57:05,094 - fathom_rag - INFO - Starting Fathom RAG Dashboard...
+2026-02-02 15:57:05,095 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 15:57:05,095 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:57:06,226 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:57:06,232 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 15:57:06,236 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 15:57:08,363 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 15:57:08,366 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 15:57:09,023 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 15:57:09,030 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 15:57:09,048 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 15:57:11,363 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 15:57:11,364 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 15:57:13,960 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 15:57:17,424 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 15:57:17,428 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 15:57:38,022 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 15:57:38,022 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 15:57:40,444 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 15:57:40,449 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 15:57:40,452 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 15:57:42,602 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 15:57:42,607 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 15:57:42,951 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 15:57:42,954 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 15:57:42,959 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 15:57:45,446 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 15:57:45,447 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 15:57:48,361 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 15:57:51,264 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 15:57:51,269 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 15:59:44,615 - fathom_rag - INFO - Shutting down Fathom RAG Dashboard...
+2026-02-02 15:59:47,519 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 15:59:47,633 - fathom_rag - INFO - Starting web dashboard on http://localhost:8000
+2026-02-02 16:00:09,853 - fathom_rag - INFO - Using HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 16:00:14,532 - fathom_rag - INFO - Using Google LLM (gemini-3-flash-preview)
+2026-02-02 16:00:16,023 - fathom_rag - INFO - Starting Fathom RAG Dashboard...
+2026-02-02 16:00:16,023 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 16:00:16,024 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 16:00:17,194 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 16:00:17,196 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 16:00:17,197 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 16:00:18,229 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 16:00:18,230 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 16:00:18,459 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 16:00:18,461 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 16:00:18,462 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 16:00:20,061 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 16:00:20,061 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 16:00:22,622 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 16:00:26,368 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 16:00:26,369 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 16:01:33,561 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 16:01:33,564 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 16:01:35,979 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 16:01:35,989 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 16:01:35,991 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 16:01:38,114 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 16:01:38,116 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 16:01:38,675 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 16:01:38,682 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 16:01:38,686 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 16:01:41,376 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 16:01:41,376 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 16:01:44,706 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 16:01:48,143 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 16:01:48,155 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 16:02:06,472 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 16:02:06,475 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 16:02:09,365 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 16:02:09,380 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 16:02:09,382 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 16:02:12,171 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 16:02:12,172 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 16:02:12,500 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 16:02:12,521 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 16:02:12,532 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 16:02:15,385 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 16:02:15,393 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 16:02:18,832 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 16:02:22,331 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 16:02:22,346 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 16:04:26,053 - fathom_rag - INFO - Shutting down Fathom RAG Dashboard...
+2026-02-02 16:04:29,232 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 16:04:29,355 - fathom_rag - INFO - Starting web dashboard on http://localhost:8000
+2026-02-02 16:05:21,973 - fathom_rag - INFO - Using HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 16:05:29,918 - fathom_rag - INFO - Using Google LLM (gemini-3-flash-preview)
+2026-02-02 16:05:34,899 - fathom_rag - INFO - Starting Fathom RAG Dashboard...
+2026-02-02 16:05:34,901 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 16:05:34,903 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 16:05:37,429 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 16:05:37,436 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 16:05:37,439 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 16:05:39,383 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 16:05:39,386 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 16:05:39,906 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 16:05:39,908 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 16:05:39,913 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 16:05:42,261 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 16:05:42,263 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 16:05:44,562 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 16:05:47,880 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 16:05:47,889 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 16:10:20,453 - fathom_rag - INFO - Shutting down Fathom RAG Dashboard...
+2026-02-02 16:10:22,754 - fathom_rag - INFO - Starting Fathom RAG Service
+2026-02-02 16:10:22,846 - fathom_rag - INFO - Starting web dashboard on http://localhost:8000
+2026-02-02 16:10:43,238 - fathom_rag - INFO - Using HuggingFace Embeddings (all-MiniLM-L6-v2)
+2026-02-02 16:10:47,728 - fathom_rag - INFO - Using Google LLM (gemini-3-flash-preview)
+2026-02-02 16:10:50,250 - fathom_rag - INFO - Starting Fathom RAG Dashboard...
+2026-02-02 16:10:50,250 - fathom_rag - INFO - Starting synchronization...
+2026-02-02 16:10:50,250 - fathom_rag - INFO - Fetching recordings from https://api.fathom.ai/external/v1/meetings
+2026-02-02 16:10:51,280 - fathom_rag - INFO - Found 2 recordings
+2026-02-02 16:10:51,281 - fathom_rag - INFO - Processing: unga bunga (118794290)
+2026-02-02 16:10:51,281 - fathom_rag - INFO - Fetching transcript for 118794290
+2026-02-02 16:10:52,250 - fathom_rag - INFO - Saved transcript to data\transcripts\118794290_unga_bunga.txt
+2026-02-02 16:10:52,255 - fathom_rag - INFO - Ingesting transcript 118794290 into RAG
+2026-02-02 16:10:52,388 - fathom_rag - INFO - Successfully ingested 1 chunks for 118794290
+2026-02-02 16:10:52,390 - fathom_rag - INFO - Processing: Fathom Demo (118786365)
+2026-02-02 16:10:52,391 - fathom_rag - INFO - Fetching transcript for 118786365
+2026-02-02 16:10:53,674 - fathom_rag - INFO - Saved transcript to data\transcripts\118786365_Fathom_Demo.txt
+2026-02-02 16:10:53,677 - fathom_rag - INFO - Ingesting transcript 118786365 into RAG
+2026-02-02 16:10:55,170 - fathom_rag - INFO - Sleeping to respect rate limits...
+2026-02-02 16:10:57,757 - fathom_rag - INFO - Successfully ingested 14 chunks for 118786365
+2026-02-02 16:10:57,757 - fathom_rag - INFO - Sync complete. Stats: {'new': 2, 'skipped': 0, 'errors': 0}
+2026-02-02 16:10:57,757 - fathom_rag - INFO - Starting background sync scheduler (30 min interval)
+2026-02-02 16:13:56,672 - fathom_rag - INFO - Shutting down Fathom RAG Dashboard...

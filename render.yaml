@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: fathom-rag-dashboard
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: FATHOM_API_KEY
+        sync: false # Set in Render dashboard
+      - key: GOOGLE_API_KEY
+        sync: false # Set in Render dashboard
+      - key: EMBEDDING_PROVIDER
+        value: huggingface
+      - key: LLM_PROVIDER
+        value: google
+      - key: GOOGLE_LLM_MODEL
+        value: gemini-3-flash-preview

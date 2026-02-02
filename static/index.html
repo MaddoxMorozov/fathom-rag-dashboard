@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fathom RAG Dashboard</title>
+    <meta
+      name="description"
+      content="Browse and chat with your Fathom meeting transcripts"
+    />
+    <link rel="stylesheet" href="/static/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <h1 class="logo">🎙️ Fathom RAG</h1>
+      </div>
+      <div class="header-right">
+        <div class="sync-status" id="syncStatus">
+          <span class="status-dot"></span>
+          <span class="status-text">Last sync: --</span>
+        </div>
+        <button class="btn btn-primary" id="syncBtn" onclick="triggerSync()">
+          <span class="spinner" id="syncSpinner"></span>
+          🔄 Sync
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Left Sidebar - Filters -->
+      <aside class="sidebar">
+        <div class="filter-section">
+          <h3>🔍 Search</h3>
+          <input
+            type="text"
+            class="search-input"
+            id="searchInput"
+            placeholder="Search meetings..."
+            oninput="filterMeetings()"
+          />
+        </div>
+
+        <div class="filter-section">
+          <h3>👥 Participants</h3>
+          <select
+            class="participant-select"
+            id="participantFilter"
+            onchange="filterMeetings()"
+          >
+            <option value="">All Participants</option>
+          </select>
+        </div>
+
+        <div class="filter-section">
+          <h3>📊 Stats</h3>
+          <div class="stats-card">
+            <div class="stat-item">
+              <span class="stat-value" id="totalMeetings">0</span>
+              <span class="stat-label">Meetings</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" id="totalParticipants">0</span>
+              <span class="stat-label">Participants</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="selection-actions">
+          <button class="btn btn-secondary" onclick="selectAll()">
+            Select All
+          </button>
+          <button class="btn btn-secondary" onclick="clearSelection()">
+            Clear
+          </button>
+        </div>
+      </aside>
+
+      <!-- Middle - Meeting List -->
+      <section class="meeting-list" id="meetingList">
+        <div class="loading-placeholder">
+          <div class="spinner large"></div>
+          <p>Loading meetings...</p>
+        </div>
+      </section>
+
+      <!-- Right Panel - Chat -->
+      <aside class="chat-panel">
+        <div class="chat-header">
+          <h3>💬 Chat with Meetings</h3>
+          <div class="selected-badges" id="selectedBadges">
+            <span class="badge">0 selected</span>
+          </div>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+          <div class="chat-welcome">
+            <p>👋 Select meetings and ask questions about them!</p>
+            <p class="hint">Leave none selected to search all meetings.</p>
+          </div>
+        </div>
+
+        <div class="chat-input-container">
+          <textarea
+            class="chat-input"
+            id="chatInput"
+            placeholder="Ask a question about your meetings..."
+            rows="2"
+            onkeydown="handleChatKeydown(event)"
+          ></textarea>
+          <button class="btn btn-primary send-btn" onclick="sendMessage()">
+            Send ➤
+          </button>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Meeting Detail Modal -->
+    <div class="modal" id="meetingModal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 id="modalTitle">Meeting Title</h2>
+          <button class="modal-close" onclick="closeModal()">✕</button>
+        </div>
+        <div class="modal-body">
+          <div class="modal-meta" id="modalMeta"></div>
+          <div class="modal-transcript" id="modalTranscript">
+            <div class="spinner"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
