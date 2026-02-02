@@ -3,8 +3,10 @@ services:
     name: fathom-rag-dashboard
     env: python
     buildCommand: pip install -r requirements.txt
-    startCommand: python main.py
+    startCommand: uvicorn src.web:app --host 0.0.0.0 --port $PORT
     envVars:
+      - key: PYTHONUNBUFFERED
+        value: 1
       - key: FATHOM_API_KEY
         sync: false # Set in Render dashboard
       - key: GOOGLE_API_KEY
