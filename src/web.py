@@ -52,8 +52,9 @@ async def lifespan(app: FastAPI):
     """Startup and shutdown events."""
     logger.info("Starting Fathom RAG Dashboard...")
     
-    # Run initial sync on startup
-    sync_state["last_stats"] = sync_manager.sync_all()
+    # Schedule initial sync to run immediately in background
+    logger.info("Scheduling initial background sync...")
+    scheduler.add_job(run_sync_background)
     sync_state["last_sync"] = datetime.now().isoformat()
     
     # Start scheduler for periodic sync
